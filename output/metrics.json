@@ -1,0 +1,14 @@
+{
+  "requests": 6000,
+  "asis_breach_rate": 0.1362,
+  "tobe_breach_rate": 0.0582,
+  "asis_misroute_rate": 0.1198,
+  "tobe_misroute_rate": 0.0588,
+  "asis_median_first_response_h": 8.75,
+  "tobe_median_first_response_h": 5.84,
+  "asis_emergency_breach_rate": 0.521,
+  "tobe_emergency_breach_rate": 0.1162,
+  "understated_emergencies": 132,
+  "understated_emergencies_caught": 132,
+  "breaches_avoided": 468
+}

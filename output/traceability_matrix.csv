@@ -1,0 +1,9 @@
+requirement,priority,stories,uat_cases
+FR-01,Must,"US-01, US-06","UAT-01, UAT-02, UAT-03, UAT-12"
+FR-02,Must,US-01,"UAT-01, UAT-02, UAT-03"
+FR-03,Must,US-02,"UAT-04, UAT-05, UAT-06"
+FR-04,Must,US-03,"UAT-07, UAT-08"
+FR-05,Must,US-04,"UAT-09, UAT-10"
+FR-06,Should,US-05,UAT-11
+FR-07,Must,US-06,UAT-12
+FR-08,Should,US-07,UAT-13
